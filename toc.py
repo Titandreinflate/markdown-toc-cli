@@ -19,3 +19,8 @@ def _heading_text(raw: str) -> str:
     return text.strip()
 
 
+def _slug(label: str) -> str:
+    lowered = label.lower()
+    return re.sub(r"[^\w-]+", "-", lowered, flags=re.UNICODE).strip("-")
+
+
