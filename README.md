@@ -30,4 +30,4 @@ The CLI reads the required `--input` path as UTF-8. It accepts ATX headings with
 
 Heading labels retain link and image text but drop their destinations; inline code markers, emphasis markers, and HTML tags are removed. Slugs are lowercase, keep Unicode word characters, underscores, and hyphens, and replace runs of other characters with hyphens. The generated list is written to standard output; input and argument errors are reported to standard error.
 
-<!-- last-checked: 2026-12-31 -->
+<!-- last-checked: 2027-01-01 -->
